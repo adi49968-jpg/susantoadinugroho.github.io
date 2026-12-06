@@ -1,268 +1,113 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Susanto Adi Nugroho — Sistem Komputer Universitas Budi Luhur &amp; IT Specialist PT RKARI</title>
-    <meta name="description" content="Profil resmi Susanto Adi Nugroho, mahasiswa Sistem Komputer Universitas Budi Luhur (peraih juara KTI nasional) dan IT Support / System Specialist PT RKARI.">
-    <meta name="keywords" content="Susanto Adi Nugroho, Universitas Budi Luhur, Sistem Komputer, PT RKARI, PT Ratu Karmel Rope Access Indonesia, SI-ART Banten, IKMI Robot Competition, FUSE 2025">
-    <meta name="author" content="Susanto Adi Nugroho">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Susanto Adi Nugroho - Sistem Komputer Universitas Budi Luhur &amp; IT Specialist PT RKARI</title>
+<meta name="description" content="Profil resmi Susanto Adi Nugroho, mahasiswa Sistem Komputer Universitas Budi Luhur (peraih juara KTI nasional) dan IT Support / System Specialist PT RKARI.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Susanto Adi Nugroho","jobTitle":"IT Support / System Specialist","telephone":"+6285864542054","email":"adi49968@gmail.com","worksFor":{"@type":"Organization","name":"PT Ratu Karmel Rope Access Indonesia (PT RKARI)","url":"https://ratukarmel.com"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universitas Budi Luhur","url":"https://budiluhur.ac.id"}}
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,sans-serif;background:#0b1120;color:#f8fafc;line-height:1.65;background-image:radial-gradient(circle at 15% 10%,rgba(37,99,235,.18),transparent 40%),radial-gradient(circle at 85% 30%,rgba(56,189,248,.12),transparent 45%)}
+.nav{position:sticky;top:0;z-index:50;background:rgba(11,17,32,.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(148,163,184,.15)}
+.nav-in{max-width:940px;margin:auto;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.brand{font-weight:800;font-size:1.1rem;color:#fff;text-decoration:none}
+.brand span{color:#38bdf8}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+.links a{color:#94a3b8;text-decoration:none;font-size:.9rem;font-weight:500}
+.links a:hover{color:#38bdf8}
+.wrap{max-width:940px;margin:auto;padding:32px 20px 64px}
+.hero{background:linear-gradient(145deg,rgba(30,41,59,.85),rgba(15,23,42,.95));border:1px solid rgba(148,163,184,.2);border-top:3px solid #38bdf8;border-radius:18px;padding:38px 32px;margin-bottom:44px;box-shadow:0 20px 40px -15px rgba(0,0,0,.5)}
+.badge{display:inline-block;background:rgba(56,189,248,.15);border:1px solid rgba(56,189,248,.35);color:#38bdf8;font-size:.78rem;font-weight:600;padding:4px 12px;border-radius:99px;margin-bottom:14px}
+h1{font-size:2.3rem;line-height:1.15;margin-bottom:14px;letter-spacing:-.02em}
+.lead{color:#94a3b8;font-size:1.03rem;margin-bottom:24px;max-width:760px}
+.lead strong{color:#f8fafc}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:10px 18px;border-radius:10px;font-size:.92rem;font-weight:600;text-decoration:none;cursor:pointer;border:none;transition:.2s}
+.btn-p{background:#2563eb;color:#fff}
+.btn-p:hover{background:#1d4ed8;transform:translateY(-2px)}
+.btn-w{background:#16a34a;color:#fff}
+.btn-w:hover{background:#15803d;transform:translateY(-2px)}
+.btn-o{background:rgba(255,255,255,.05);border:1px solid rgba(148,163,184,.2);color:#f8fafc}
+.btn-o:hover{border-color:#38bdf8;background:rgba(56,189,248,.1);transform:translateY(-2px)}
+section{margin-bottom:48px;scroll-margin-top:80px}
+.stag{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#38bdf8}
+h2{font-size:1.45rem;margin:4px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:rgba(30,41,59,.65);border:1px solid rgba(148,163,184,.15);border-radius:14px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(56,189,248,.5);background:rgba(30,41,59,.95)}
+.cmeta{font-size:.74rem;font-weight:700;text-transform:uppercase;color:#38bdf8;margin-bottom:6px}
+.card h3{font-size:1.08rem;margin-bottom:8px}
+.card p{font-size:.92rem;color:#94a3b8;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tag{font-size:.75rem;background:rgba(15,23,42,.7);border:1px solid rgba(148,163,184,.15);padding:2px 9px;border-radius:6px;color:#cbd5e1}
+.titem{background:rgba(30,41,59,.65);border:1px solid rgba(148,163,184,.15);border-left:4px solid #38bdf8;border-radius:12px;padding:20px;margin-bottom:16px}
+.thead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.torg{color:#38bdf8;font-weight:600;font-size:.92rem}
+.titem ul{padding-left:18px;color:#94a3b8;font-size:.93rem}
+.titem li{margin-bottom:5px}
+.src{background:rgba(30,41,59,.65);border:1px solid rgba(148,163,184,.15);border-radius:12px;padding:18px;cursor:pointer;transition:.2s}
+.src:hover{border-color:#38bdf8;background:rgba(30,41,59,.95);transform:translateY(-2px)}
+.stitle{color:#38bdf8;font-weight:700;font-size:.96rem;margin-bottom:4px}
+.sdesc{font-size:.86rem;color:#94a3b8}
+footer{text-align:center;color:#94a3b8;font-size:.86rem;margin-top:56px;padding-top:20px;border-top:1px solid rgba(148,163,184,.15)}
+</style>
+</head>
+<body>
+<div class="nav"><div class="nav-in">
+<a href="#" class="brand">Susanto Adi Nugroho<span>.</span></a>
+<div class="links">
+<a href="#prestasi">Prestasi &amp; Riset</a>
+<a href="#pengalaman">Pengalaman</a>
+<a href="#keahlian">Keahlian</a>
+<a href="#sumber">Sumber Resmi</a>
+<a href="#kontak">Kontak</a>
+</div></div></div>
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Susanto Adi Nugroho",
-      "jobTitle": "IT Support / System Specialist",
-      "description": "Mahasiswa Sistem Komputer Universitas Budi Luhur dan IT Support / System Specialist di PT Ratu Karmel Rope Access Indonesia (PT RKARI).",
-      "telephone": "+6285864542054",
-      "email": "adi49968@gmail.com",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "PT Ratu Karmel Rope Access Indonesia (PT RKARI)",
-        "url": "https://ratukarmel.com"
-      },
-      "alumniOf": {
-        "@type": "CollegeOrUniversity",
-        "name": "Universitas Budi Luhur",
-        "url": "https://budiluhur.ac.id"
-      },
-      "knowsAbout": [
-        "Sistem Komputer",
-        "Infrastruktur IT",
-        "Pengembangan Web",
-        "Internet of Things (IoT)",
-        "Otomasi Data (Excel VBA dan Python)",
-        "Karya Tulis Ilmiah"
-      ],
-      "award": [
-        "Juara 3 Lomba Karya Tulis Ilmiah - 2026 National IKMI Robot Competition",
-        "Juara Harapan 1 Lomba Karya Tulis Ilmiah - FUSE 2025 Politeknik Negeri Bandung",
-        "Top 15 Innovation Idea Competition - Hasanuddin Techno Fest 2026"
-      ]
-    }
-    </script>
+<div class="wrap">
+<header class="hero">
+<span class="badge">Sistem Komputer · IT &amp; System · Riset</span>
+<h1>Susanto Adi Nugroho</h1>
+<p class="lead"><strong>Susanto Adi Nugroho</strong> adalah mahasiswa Program Studi <strong>Sistem Komputer</strong>, Fakultas Teknologi Informasi, <strong>Universitas Budi Luhur</strong> di Jakarta Raya, sekaligus berkarier secara profesional sebagai <strong>IT Support / System Specialist</strong> di <strong>PT Ratu Karmel Rope Access Indonesia (PT RKARI)</strong>.</p>
+<div class="btns">
+<a href="#kontak" class="btn btn-p">Hubungi Saya</a>
+<button type="button" class="btn btn-o" onclick="go('https://ratukarmel.com')">Profil PT RKARI ↗</button>
+<button type="button" class="btn btn-o" onclick="go('https://budiluhur.ac.id')">Rilis Kampus ↗</button>
+</div>
+</header>
 
-    <style>
-        :root {
-            --bg-main: #0b1120;
-            --bg-card: rgba(30, 41, 59, 0.7);
-            --bg-card-hover: rgba(30, 41, 59, 0.95);
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --accent: #38bdf8;
-            --accent-glow: rgba(56, 189, 248, 0.15);
-            --primary-btn: #2563eb;
-            --primary-btn-hover: #1d4ed8;
-            --wa-btn: #16a34a;
-            --wa-btn-hover: #15803d;
-            --border: rgba(148, 163, 184, 0.15);
-            --border-hover: rgba(56, 189, 248, 0.45);
-        }
+<section id="prestasi">
+<span class="stag">Rekam Jejak &amp; Inovasi</span>
+<h2>Prestasi Akademik &amp; Proyek Pilihan</h2>
+<div class="grid">
+<div class="card"><div><div class="cmeta">Prestasi Nasional · Mei 2026</div><h3>Juara 3 Lomba Karya Tulis Ilmiah (IKMI Robot Competition 2026)</h3><p>Meraih Juara 3 Scientific Writing Competition tingkat nasional di STMIK IKMI Cirebon bersama tim Sistem Komputer Universitas Budi Luhur.</p></div><div class="tags"><span class="tag">Karya Tulis Ilmiah</span><span class="tag">Inovasi Teknologi</span></div></div>
 
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-            background-color: var(--bg-main);
-            background-image: 
-                radial-gradient(circle at 15% 10%, rgba(37, 99, 235, 0.16), transparent 35%),
-                radial-gradient(circle at 85% 30%, rgba(56, 189, 248, 0.12), transparent 40%);
-            color: var(--text-primary);
-            line-height: 1.65;
-            min-height: 100vh;
-        }
+<div class="card"><div><div class="cmeta">Riset &amp; Pengabdian · 2026</div><h3>Platform Digital SI-ART Banten (PISN Kemendiktisaintek)</h3><p>Merancang infrastruktur IT dan repositori arsip digital dalam Program Inovasi Seni Nusantara (PISN) Universitas Budi Luhur untuk pelestarian teater Banten.</p></div><div class="tags"><span class="tag">Infrastruktur IT</span><span class="tag">Digitalisasi Arsip</span></div></div>
 
-        /* Sticky Glass Navbar */
-        .navbar-wrap {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(11, 17, 32, 0.8);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border);
-        }
-        nav {
-            max-width: 960px;
-            margin: 0 auto;
-            padding: 16px 24px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
-        .brand {
-            font-weight: 800;
-            font-size: 1.15rem;
-            letter-spacing: -0.02em;
-            color: var(--text-primary);
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .brand span { color: var(--accent); }
-        .nav-links { display: flex; gap: 22px; flex-wrap: wrap; }
-        .nav-links a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            font-size: 0.92rem;
-            font-weight: 500;
-            transition: color 0.2s ease;
-        }
-        .nav-links a:hover { color: var(--accent); }
+<div class="card"><div><div class="cmeta">Prestasi Nasional · 2025</div><h3>Juara Harapan 1 KTI — FUSE 2025 Politeknik Negeri Bandung</h3><p>Meraih Juara Harapan 1 Lomba Karya Tulis Ilmiah Perguruan Tinggi melalui karya "Eco Flood and Weather Detector: Alat Cerdas Peringatan Dini Banjir".</p></div><div class="tags"><span class="tag">ESP32</span><span class="tag">IoT</span><span class="tag">MQTT</span></div></div>
 
-        .container { max-width: 960px; margin: 0 auto; padding: 36px 24px 72px; }
+<div class="card"><div><div class="cmeta">Pengembangan Web · Profesional</div><h3>Website &amp; Sistem Perusahaan PT RKARI</h3><p>Pengembangan dan pengelolaan situs web resmi serta sistem internal PT Ratu Karmel Rope Access Indonesia (ratukarmel.com).</p></div><div class="tags"><span class="tag">HTML / CSS / JS</span><span class="tag">Sistem Web</span></div></div>
 
-        /* Hero Section */
-        .hero {
-            background: linear-gradient(145deg, rgba(30, 41, 59, 0.85), rgba(15, 23, 42, 0.95));
-            border: 1px solid var(--border);
-            border-radius: 20px;
-            padding: 44px 40px;
-            margin-bottom: 52px;
-            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
-            position: relative;
-            overflow: hidden;
-        }
-        .hero::before {
-            content: "";
-            position: absolute;
-            top: 0; left: 0; right: 0; height: 3px;
-            background: linear-gradient(90deg, #2563eb, #38bdf8, #34d399);
-        }
-        .badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: var(--accent-glow);
-            border: 1px solid rgba(56, 189, 248, 0.3);
-            color: var(--accent);
-            font-size: 0.8rem;
-            font-weight: 600;
-            padding: 5px 14px;
-            border-radius: 999px;
-            margin-bottom: 18px;
-        }
-        h1 {
-            font-size: 2.5rem;
-            line-height: 1.15;
-            margin-bottom: 16px;
-            letter-spacing: -0.03em;
-            background: linear-gradient(to right, #ffffff, #cbd5e1);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .lead {
-            font-size: 1.06rem;
-            color: var(--text-secondary);
-            margin-bottom: 28px;
-            max-width: 780px;
-        }
-        .lead strong { color: var(--text-primary); font-weight: 600; }
+<div class="card"><div><div class="cmeta">Kompetisi Inovasi · 2026</div><h3>SEWAS — Hasanuddin Techno Fest 2026</h3><p>Sustainable Energy and Water System: inovasi pengolahan air dan pemanfaatan limbah sebagai sumber energi berkelanjutan (Top 15 Nasional).</p></div><div class="tags"><span class="tag">Top 15 Nasional</span><span class="tag">Energi Bersih</span></div></div>
 
-        .cta-group { display: flex; gap: 12px; flex-wrap: wrap; }
-        .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 11px 20px;
-            border-radius: 10px;
-            font-size: 0.94rem;
-            font-weight: 600;
-            text-decoration: none;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            border: none;
-        }
-        .btn-primary { background: var(--primary-btn); color: #fff; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35); }
-        .btn-primary:hover { background: var(--primary-btn-hover); transform: translateY(-2px); }
-        .btn-wa { background: var(--wa-btn); color: #fff; box-shadow: 0 4px 14px rgba(22, 163, 74, 0.3); }
-        .btn-wa:hover { background: var(--wa-btn-hover); transform: translateY(-2px); }
-        .btn-outline {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid var(--border);
-            color: var(--text-primary);
-        }
-        .btn-outline:hover {
-            border-color: var(--accent);
-            background: rgba(56, 189, 248, 0.08);
-            transform: translateY(-2px);
-        }
+<div class="card"><div><div class="cmeta">Robotika &amp; Otomasi</div><h3>TechnoCorner UGM &amp; Otomasi Data</h3><p>Partisipasi kompetisi robotika line follower di UGM serta pengembangan dashboard laporan dan skrip otomasi dengan Excel VBA dan Python.</p></div><div class="tags"><span class="tag">Robotika</span><span class="tag">Excel VBA</span><span class="tag">Python</span></div></div>
+</div>
+</section>
 
-        /* Section Headings */
-        section { margin-bottom: 56px; scroll-margin-top: 84px; }
-        .section-header { margin-bottom: 24px; }
-        .section-tag {
-            font-size: 0.78rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.08em;
-            color: var(--accent);
-            display: block;
-            margin-bottom: 4px;
-        }
-        h2 { font-size: 1.55rem; letter-spacing: -0.02em; color: var(--text-primary); }
+<section id="pengalaman">
+<span class="stag">Karier &amp; Akademik</span>
+<h2>Pengalaman Kerja &amp; Pendidikan</h2>
+<div class="titem"><div class="thead"><h3>IT Support / System Specialist (Divisi IT &amp; System)</h3><span class="torg">PT Ratu Karmel Rope Access Indonesia (PT RKARI)</span></div>
+<ul><li>Mengelola situs web resmi perusahaan, sistem internal, dan infrastruktur IT.</li><li>Menyiapkan dokumen teknis dan administrasi proyek (SPH, SPK, BAST, dan invoice).</li><li>Mengatur jadwal survei klien, merekap data operasional, serta menyusun notulensi rapat.</li></ul></div>
 
-        /* Cards Grid */
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-        .card {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
-            border-radius: 16px;
-            padding: 24px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-        }
-        .card:hover {
-            transform: translateY(-4px);
-            border-color: var(--border-hover);
-            background: var(--bg-card-hover);
-            box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.45);
-        }
-        .card-meta {
-            font-size: 0.75rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--accent);
-            margin-bottom: 8px;
-        }
-        .card h3 { font-size: 1.12rem; margin-bottom: 10px; color: var(--text-primary); line-height: 1.35; }
-        .card p { font-size: 0.93rem; color: var(--text-secondary); margin-bottom: 18px; }
-        .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
-        .tag {
-            font-size: 0.76rem;
-            background: rgba(15, 23, 42, 0.7);
-            border: 1px solid var(--border);
-            padding: 3px 10px;
-            border-radius: 6px;
-            color: #cbd5e1;
-        }
-        .card-action {
-            margin-top: 16px;
-            padding-top: 12px;
-            border-top: 1px solid var(--border);
-        }
-        .link-btn {
-            background: none;
-            border: none;
-            color: var(--accent);
-            font-size: 0.88rem;
-            font-weight: 600;
-            cursor: pointer;
-            padding: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 4px;
-        }
-        .link-btn:hover { text-decoration: underline; }
+<div class="titem"><div class="thead"><h3>Mahasiswa Program Studi Sistem Komputer</h3><span class="torg">Universitas Budi Luhur — Fakultas Teknologi Informasi</span></div>
+<ul><li>Aktif dalam riset terapan IoT, digitalisasi sistem, dan kompetisi karya tulis ilmiah tingkat nasional.</li><li>Menjabat sebagai Ketua Divisi Humas pada Himpunan Mahasiswa Sistem Komputer (HMSK).</li></ul></div>
+</section>
 
-        /* Timeline / Experience */
-        .timeline-item {
-            background: var(--bg-card);
-            border: 1px solid var(--border);
+<section id="keahlian">
+<span class="stag">Kompetensi Teknis</span>
+<h2>Keahlian Utama</h2>
+<div class="grid">
